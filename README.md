@@ -1,13 +1,13 @@
 # Pollyaxis website
 
-Open [the homepage](index.html) locally or serve the static files together. The site needs no build step, application backend, account or database. The home page displays recorded outcomes. To run the examples, use the matching [source and standalone laboratory](https://github.com/CotaExplore/pollyaxis/tree/8ad288f474d3f5d8bbf2da973eced4602610d469).
+Open [the homepage](index.html) locally or serve the static files together. The site needs no build step, application backend, account or database. The home page displays recorded outcomes. To run the examples, use the matching [source and standalone laboratory](https://github.com/CotaExplore/pollyaxis/tree/797c20445da5384bdb4dedc0031964300fae4a74).
 
 ## Guide to the pages
 
 - [Homepage and examples](index.html) · ticket assignments, declaration order, image reconstruction and observing plans.
 - [Downloads](downloads.html) · a commit-specific source ZIP, version checks and [local laboratory instructions](downloads.html#laboratory). No binary installers are distributed.
 - [Handbook Draft 16](handbook.html) · the web edition. Use [commands for this checkout](downloads.html#book) when the book describes packaged or companion materials.
-- [Language reference](reference/index.html) · grammar, [full technical specification](https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/specification/technical-specification.md) and [research](reference/index.html#research).
+- [Language reference](reference/index.html) · grammar, [full technical specification](https://github.com/CotaExplore/pollyaxis/blob/797c20445da5384bdb4dedc0031964300fae4a74/specification/technical-specification.md) and [research](reference/index.html#research).
 - [Help and credits](project.html) · support, security, privacy, attribution and [licence status](project.html#licence). For sensitive reports, see [SECURITY.md](SECURITY.md).
 
 ## Test a source change
