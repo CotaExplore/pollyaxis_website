@@ -30,7 +30,7 @@
 </article></section>
 <section id="learn"><div><small>02 &nbsp; Your first programme</small><h2>Can the answer come first?</h2><p>Yes, on the page. To calculate the answer, the engine still needs the value of <code>seed</code>. The definition further down gives it 21, so doubling it gives 42.</p>
 <p>From the <a href="#source">source directory</a>, run <code>node cli.mjs run examples/twice.plyx</code>. Move the seed above the answer and see whether the result changes.</p>
-<a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/twice.plyx">Open twice.plyx on GitHub&nbsp;<span class="out" aria-hidden="true"></span></a></div>
+<a href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/examples/twice.plyx">Open twice.plyx on GitHub&nbsp;<span class="out" aria-hidden="true"></span></a></div>
 <div><small>twice.plyx</small>
 <pre tabindex="0" role="region" aria-label="Source listing"><code><b>import</b> Core
 <b>import</b> Integer
@@ -63,11 +63,11 @@
   }
 }
 </code></pre></details>
-<a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/scan.plyx">Open scan.plyx on GitHub&nbsp;<span class="out" aria-hidden="true"></span></a></div>
+<a href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/examples/scan.plyx">Open scan.plyx on GitHub&nbsp;<span class="out" aria-hidden="true"></span></a></div>
 <article aria-label="Detector readings"><small>Extra measurement</small>
 <div class="line" role="group" aria-label="Diagonal measurement"><button data-case="0" aria-pressed="true">None</button><button data-case="1" aria-pressed="false">Diagonal 4</button><button data-case="2" aria-pressed="false">Diagonal 3</button></div>
 <div aria-live="polite" aria-atomic="true"><div class="images"></div><strong id="finding"></strong></div>
-<p>Recorded results from the handbook’s image reconstruction project, <a href="handbook.html#scan">pages 220–222</a>.</p><p><a id="request" href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/scan-rows.json">scan-rows.json</a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/scan-results.md">All results</a></p>
+<p>Recorded results from the handbook’s image reconstruction project, <a href="handbook.html#scan">pages 220–222</a>.</p><p><a id="request" href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/examples/scan-rows.json">scan-rows.json</a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/examples/scan-results.md">All results</a></p>
 </article></section><section id="night"><div><small>04 &nbsp; Observatory planning</small>
 <h2>Can the whole plan change at once?</h2>
 <p>You have six hours on a telescope and twelve units of energy. An hour of survey work costs one unit, calibration costs two and imaging costs three. Try moving from one hour of survey, four of calibration and one of imaging to two hours of each.</p>
@@ -77,7 +77,7 @@
 <p>Hours in order of survey, calibration and imaging</p>
 <dl><div><dt>Original plan</dt><dd>1 · 4 · 1</dd></div><div><dt>After assessment</dt><dd id="plan">2 · 2 · 2</dd></div></dl>
 <output id="outcome" aria-live="polite">The new plan meets both budgets and the calibration requirement. All three allocations change together.</output>
-<p><a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/collective/night.ts">Inspect the example and its assumptions</a></p></article></section>
+<p><a href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/examples/collective/night.ts">Inspect the example and its assumptions</a></p></article></section>
 <section id="source"><div><small>05 &nbsp; Get started</small><h2>Run Pollyaxis on your computer</h2><p>Download the source from GitHub and extract it. Open a terminal in the folder containing <code>cli.mjs</code>. You’ll need Node.js 24.24.0 to follow the tested setup. The engine runs locally without an account or additional npm packages.</p>
 <a class="button" href="downloads.html">Download the source and laboratory →</a>
 <p>Use the snapshot for build 42 to follow these examples. The Windows, macOS and Linux installers are still being tested. <a href="downloads.html#laboratory">Run the standalone laboratory</a> to inspect a programme in your browser.</p>
@@ -94,8 +94,8 @@ node query.mjs scan-odd.json
 cd ..</code></pre>
 <p>You should see three rows, then one, then a complete result with no rows. <a href="handbook.html#diagonal">Why does the last reading fail?</a></p></div></section>
 <section id="reading"><div><small>06 &nbsp; Further reading</small><h2>Where to go next</h2><p>Start with the first programme or choose a problem you recognise. The web edition of Handbook Draft 16 includes exercises, worked answers and a searchable glossary.</p><a href="handbook.html#contents">Open the handbook →</a></div>
-<div class="chapters"><a href="handbook.html#first"><span>01</span>Your first programme</a><a href="handbook.html#rota"><span>02</span>Exchanging on-call shifts</a><a href="handbook.html#technical"><span>03</span>Engineering and science</a><a href="handbook.html#findterm"><span>04</span>Look up a word or diagnostic</a><a href="reference/index.html"><span>05</span>Technical guide and grammar</a><a href="handbook.html#librarywalk"><span>06</span>Standard library</a><a href="reference/index.html#research"><span>07</span>Research and academic references</a><a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/specification/technical-specification.md"><span>08</span>Full technical specification&nbsp;<span class="out" aria-hidden="true"></span></a></div></section></main>
-<footer><div class="wrap"><strong>Pollyaxis · CotaExplore</strong><a href="reference/index.html#research">Research</a><a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/specification/technical-specification.md">Specification</a><a href="project.html#licence">Licence and credits</a><a href="project.html#support">Support</a><a href="project.html#security">Security</a><a href="project.html#privacy">Privacy</a><a href="https://github.com/CotaExplore/pollyaxis_website">Website source&nbsp;<span class="out" aria-hidden="true"></span></a></div></footer>
+<div class="chapters"><a href="handbook.html#first"><span>01</span>Your first programme</a><a href="handbook.html#rota"><span>02</span>Exchanging on-call shifts</a><a href="handbook.html#technical"><span>03</span>Engineering and science</a><a href="handbook.html#findterm"><span>04</span>Look up a word or diagnostic</a><a href="reference/index.html"><span>05</span>Technical guide and grammar</a><a href="handbook.html#librarywalk"><span>06</span>Standard library</a><a href="reference/index.html#research"><span>07</span>Research and academic references</a><a href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/specification/technical-specification.md"><span>08</span>Full technical specification&nbsp;<span class="out" aria-hidden="true"></span></a></div></section></main>
+<footer><div class="wrap"><strong>Pollyaxis · CotaExplore</strong><a href="reference/index.html#research">Research</a><a href="https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/specification/technical-specification.md">Specification</a><a href="project.html#licence">Licence and credits</a><a href="project.html#support">Support</a><a href="project.html#security">Security</a><a href="project.html#privacy">Privacy</a><a href="https://github.com/CotaExplore/pollyaxis_website">Website source&nbsp;<span class="out" aria-hidden="true"></span></a></div></footer>
 <script>
 const buttons = document.querySelectorAll('button[data-mode]');
 const result = document.querySelector('#exchange output');
@@ -135,7 +135,7 @@ function showScan(i) {
   images.append(figure);
  }
  const request=document.getElementById('request');
- request.href='https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/'+file;
+ request.href='https://github.com/CotaExplore/pollyaxis/blob/8ad288f474d3f5d8bbf2da973eced4602610d469/examples/'+file;
  request.textContent=file;
  document.getElementById('finding').textContent=findings[i];
  for(const b of document.querySelectorAll('[data-case]')) b.setAttribute('aria-pressed',String(Number(b.dataset.case)===i));
