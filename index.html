@@ -12,22 +12,23 @@
 article{background:white;border:1px solid #d2dad9;padding:clamp(18px,3vw,36px);box-shadow:0 10px 36px #2635450a;border-radius:12px}button{font:inherit;cursor:pointer;color:#15384c;border:1px solid #96aab6;background:white;padding:10px 15px;border-radius:6px}button[aria-pressed=true]{background:#103551;color:white;border-color:#103551}.line{gap:8px;font-size:15px}dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}dl div{border:1px dashed #87a5b1;background:#f1f8fa;padding:14px;border-radius:6px}dd{margin:0;font:32px Georgia,serif}dt{font-size:14px;margin-bottom:6px}output{display:block;min-height:3.4em;font-weight:600;color:#006444}output.bad{color:#973716}article p{font-size:14px;margin:8px 0 0}pre{background:#0a2031;color:#eaf7ff;overflow:auto;padding:22px;font:15px/1.8 monospace;border-radius:9px}pre b{color:#76e4bf}pre i{color:#ffcc5a;font-style:normal}section>*{min-width:0}a:focus-visible,button:focus-visible{outline:3px solid #ea9211;outline-offset:5px}
 @media(max-width:760px){.hero,section{grid-template-columns:1fr;gap:28px}.hero{background:none}img{max-width:330px;margin:auto}nav,.links{gap:16px}nav .line{gap:14px}.hero{padding:36px 0}h1{font-size:clamp(42px,10vw,62px)}pre{font-size:13px;padding:14px}article button{padding:10px}.links{font-size:15px}}
 .images{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0}.grid{display:grid;grid-template-columns:repeat(2,42px);gap:2px}.grid span{text-align:center;line-height:42px;font-weight:bold;background:#ebf1f4}.grid .v1{background:#78dec6}.grid .v2{background:#164975;color:white}figure{margin:0}figcaption{font-size:14px;margin-top:5px}details{margin:20px 0}summary{cursor:pointer}#image{align-items:start}#image .line button{font-size:14px;padding:8px 10px}#image article a{overflow-wrap:anywhere}nav .line{gap:16px}
+.skip{position:absolute;top:-12rem;background:#fff;color:#092238;padding:14px}.skip:focus{top:0}section{scroll-margin-top:1rem}code{overflow-wrap:anywhere}section p a,article a,.chapters a{color:#065964}.chapters a{display:block;border-bottom:1px solid #c3d0cf;padding:15px 0;text-decoration:none}.chapters a:hover{text-decoration:underline}.chapters span{display:inline-block;width:3em;color:#48687a;font:14px monospace}.chapters h2{font-size:32px}.getting{background:#e8efed;padding:clamp(18px,3vw,38px);border-radius:14px}h3{line-height:1.28}.getting pre{white-space:pre-wrap;overflow-wrap:anywhere}nav .line{font-size:16px;gap:22px}footer .wrap{gap:15px}footer a{font-size:15px}#source{align-items:start}#source .button{display:inline-block;background:#093c4c;color:white}nav a{padding:6px 0} @media(max-width:760px){nav .line{font-size:14px;gap:8px 15px}.hero h1{font-size:clamp(40px,10vw,62px)}section,.hero{gap:24px}nav{padding:18px 0}footer .wrap{align-items:start;flex-direction:column}}
 </style>
 </head>
-<body>
+<body><a class="skip" href="#main">Skip to examples</a>
 <header><div class="wrap">
-<nav aria-label="Main"><a class="brand" href="./index.html"><span class="mark"></span>Pollyaxis</a><div class="line"><a href="#exchange">Example</a><a href="#learn">First programme</a><a href="#image">Image project</a><a href="https://github.com/CotaExplore/pollyaxis">GitHub &#8599;&#xfe0e;</a></div></nav>
+<nav aria-label="Main"><a class="brand" href="./index.html"><span class="mark"></span>Pollyaxis</a><div class="line"><a href="#source">Get started</a><a href="#exchange">Examples</a><a href="handbook.html#contents">Handbook</a><a href="reference/index.html">Language reference</a><a href="https://github.com/CotaExplore/pollyaxis">GitHub &#8599;&#xfe0e;</a></div></nav>
 <div class="hero"><div><small>Open-source programming language</small>
 <h1>Nonlinear<br>programming<br>with Pollyaxis</h1>
 <p>Describe how the parts of your programme depend on one another. Pollyaxis follows those relationships to work out what can happen first and which changes must happen together.</p>
-<div class="links"><a class="button" href="#exchange">Try a seat exchange ↓</a><a href="#learn">Read the code</a></div></div>
+<div class="links"><a class="button" href="#exchange">Try a seat exchange ↓</a><a href="handbook.html#about">Read the handbook →</a></div></div>
 <img src="sphere.png" width="1254" height="1254" alt="">
 </div></div></header>
-<main class="wrap">
+<main id="main" class="wrap">
 <section id="exchange"><div><small>01 &nbsp; A change with no first step</small>
 <h2>Who moves first?</h2>
 <p>Two people at a sold-out concert want to swap seats. The first ticket says A and the second says B. Each seat can belong to only one person.</p>
-<p>Try changing the first ticket to B. Then try exchanging both. When you describe both assignments as one proposal, Pollyaxis can check the seating rule before anyone moves.</p>
+<p>Try changing the first ticket to B. Then try exchanging both. When you describe both assignments as one proposal, Pollyaxis can check the seating rule before anyone moves.</p><a href="handbook.html#seats">Follow the ticket check line by line →</a>
 </div>
 <article aria-label="Seat exchange illustration">
 <div class="line"><button aria-pressed="true" data-mode="one">Change one ticket</button><button aria-pressed="false" data-mode="both">Exchange both</button></div>
@@ -37,7 +38,7 @@ article{background:white;border:1px solid #d2dad9;padding:clamp(18px,3vw,36px);b
 <p><a href="partial.plyx" download>One ticket ↓</a> &nbsp; <a href="exchange.plyx" download>Both tickets ↓</a></p>
 </article></section>
 <section id="learn"><div><small>02 &nbsp; Your first programme</small><h2>Can the answer come first?</h2><p>Yes, on the page. To calculate the answer, the engine still needs the value of <code>seed</code>. The definition further down gives it 21, so doubling it gives 42.</p>
-<p>Save the code as <code>twice.plyx</code>. With Pollyaxis installed, run <code>pollyaxis run twice.plyx</code>. Move the seed above the answer and see whether the result changes.</p>
+<p>From the <a href="#source">source directory</a>, run <code>node cli.mjs run examples/twice.plyx</code>. Move the seed above the answer and see whether the result changes.</p>
 <a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/twice.plyx">Open twice.plyx on GitHub &#8599;&#xfe0e;</a></div>
 <div><small>twice.plyx</small>
 <pre tabindex="0"><code><b>import</b> Core
@@ -75,12 +76,38 @@ article{background:white;border:1px solid #d2dad9;padding:clamp(18px,3vw,36px);b
 <article aria-label="Detector readings"><small>Extra measurement</small>
 <div class="line"><button data-case="0" aria-pressed="true">None</button><button data-case="1" aria-pressed="false">Diagonal 4</button><button data-case="2" aria-pressed="false">Diagonal 3</button></div>
 <div aria-live="polite"><div class="images"></div><strong id="finding"></strong></div>
-<p>Recorded results from the handbook’s image reconstruction project, pages 220–222.</p><p><a id="request"></a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/scan-results.md">All results</a></p>
-</article></section></main>
-<footer><div class="wrap"><strong>Pollyaxis</strong><a href="https://github.com/CotaExplore/pollyaxis_website">Website source &#8599;&#xfe0e;</a></div></footer>
+<p>Recorded results from the handbook’s image reconstruction project, <a href="handbook.html#scan">pages 220–222</a>.</p><p><a id="request"></a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/scan-results.md">All results</a></p>
+</article></section><section id="night"><div><small>04 &nbsp; Observatory planning</small>
+<h2>Can the whole plan change at once?</h2>
+<p>You have six hours on a telescope and twelve units of energy. An hour of survey work costs one unit, calibration costs two and imaging costs three. Try moving from one hour of survey, four of calibration and one of imaging to two hours of each.</p>
+<p>Both plans meet the budgets. Changing any one allocation alone breaks the time limit or leaves time unused. The programme can assess all three together, just as it did with the two tickets.</p>
+<a href="handbook.html#night">Work through the observatory project →</a></div>
+<article><small>Recorded engine results</small><h3>How much calibration does the instrument need?</h3><div class="line"><button data-hours="2" aria-pressed="true">At least 2 hours</button><button data-hours="3" aria-pressed="false">At least 3 hours</button></div>
+<p>Hours in order of survey, calibration and imaging</p>
+<dl><div><dt>Original plan</dt><dd>1 · 4 · 1</dd></div><div><dt>After assessment</dt><dd id="plan">2 · 2 · 2</dd></div></dl>
+<output id="outcome" aria-live="polite">The new plan meets both budgets and the calibration requirement. All three allocations change together.</output>
+<p><a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/collective/night.ts">Inspect the example and its assumptions</a></p></article></section>
+<section id="source"><div><small>05 &nbsp; Get started</small><h2>Run Pollyaxis on your computer</h2><p>Download the source from GitHub and extract it. Open a terminal in the folder containing <code>cli.mjs</code>. You’ll need Node.js 24.24.0 to follow the tested setup. The engine runs locally without an account or additional npm packages.</p>
+<a class="button" href="https://github.com/CotaExplore/pollyaxis">Get the source on GitHub ↗</a>
+<p>On GitHub, choose <strong>Code → Download ZIP</strong>. This is a source checkout. The Windows, macOS and Linux installers are still being tested.</p>
+<p><a href="handbook.html#workspace">Choose an editor and set up your working directory</a></p></div>
+<div class="getting"><small>Pollyaxis 0.32.4 · Engine 42</small><h3>Check your copy</h3>
+<pre><code>node cli.mjs --version
+node cli.mjs check examples/hello.plyx
+node cli.mjs run examples/hello.plyx</code></pre>
+<p>The version line includes source profile 0.32.1. The last command prints <strong>Hello, Pollyaxis!</strong></p>
+<h3>Recreate the three images</h3><pre><code>cd examples
+node query.mjs scan-rows.json
+node query.mjs scan-four.json
+node query.mjs scan-odd.json
+cd ..</code></pre>
+<p>You should see three rows, then one, then a complete result with no rows. <a href="handbook.html#diagonal">Why does the last reading fail?</a></p></div></section>
+<section id="reading"><div><small>06 &nbsp; Further reading</small><h2>Where to go next</h2><p>Start with the first programme or choose a problem you recognise. The web edition of Handbook Draft 16 includes exercises, worked answers and a searchable glossary.</p><a href="handbook.html#contents">Open the handbook →</a></div>
+<div class="chapters"><a href="handbook.html#first"><span>01</span>Your first programme</a><a href="handbook.html#rota"><span>02</span>Exchanging on-call shifts</a><a href="handbook.html#technical"><span>03</span>Engineering and science</a><a href="handbook.html#findterm"><span>04</span>Look up a word or diagnostic</a><a href="reference/index.html"><span>05</span>Technical guide and grammar</a><a href="handbook.html#librarywalk"><span>06</span>Standard library</a></div></section></main>
+<footer><div class="wrap"><strong>Pollyaxis · CotaExplore</strong><a href="handbook.html#sources">Support and reporting</a><a href="https://github.com/CotaExplore/pollyaxis/issues">Report a bug</a><a href="https://github.com/CotaExplore/pollyaxis#attribution">Attribution</a><a href="https://github.com/CotaExplore/pollyaxis_website">Website source &#8599;&#xfe0e;</a></div></footer>
 <script>
 const buttons = document.querySelectorAll('button[data-mode]');
-const result = document.querySelector('output');
+const result = document.querySelector('#exchange output');
 for (const button of buttons) button.addEventListener('click', () => {
   const both = button.dataset.mode === 'both';
   for (const b of buttons) b.setAttribute('aria-pressed',String(b === button));
@@ -122,5 +149,14 @@ function showScan(i) {
 }
 for(const b of document.querySelectorAll('[data-case]')) b.onclick=()=>showScan(Number(b.dataset.case));
 showScan(0);
+const hours=document.querySelectorAll('[data-hours]');
+for(const button of hours) button.onclick=()=>{
+ const accepted=button.dataset.hours==='2';
+ for(const b of hours)b.setAttribute('aria-pressed',String(b===button));
+ document.getElementById('plan').textContent=accepted?'2 · 2 · 2':'1 · 4 · 1';
+ const output=document.getElementById('outcome');
+ output.classList.toggle('bad',!accepted);
+ output.textContent=accepted?'The new plan meets both budgets and the calibration requirement. All three allocations change together.':'Two hours of calibration would be too little. The existing plan stays in force, including its four calibration hours.';
+};
 </script>
 </body></html>
