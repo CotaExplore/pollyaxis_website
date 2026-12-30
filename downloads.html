@@ -11,12 +11,12 @@
 <header><div class="wrap"><nav aria-label="Main"><a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Pollyaxis</a><div class="line"><a href="index.html#exchange">Examples</a><a href="handbook.html#contents">Handbook</a><a href="reference/index.html">Reference</a><a href="downloads.html#laboratory">Laboratory</a><a href="downloads.html" aria-current="page">Downloads</a><a href="project.html">Help</a><a href="https://github.com/CotaExplore/pollyaxis">GitHub&nbsp;<span class="out" aria-hidden="true"></span></a></div></nav>
 <div class="mast"><small>Pollyaxis 0.32.4 · Engine build 42</small><h1>Downloads</h1>
 <p>One source download gives you the command line, the standalone laboratory and the examples for Handbook Draft 16. You’ll need Node.js 24.24.0 to follow the tested setup.</p>
-<div class="links"><a class="button" href="https://github.com/CotaExplore/pollyaxis/archive/797c20445da5384bdb4dedc0031964300fae4a74.zip">Download source ZIP ↓</a><a href="https://github.com/CotaExplore/pollyaxis/tree/797c20445da5384bdb4dedc0031964300fae4a74/">Browse this snapshot&nbsp;<span class="out" aria-hidden="true"></span></a><a href="#laboratory">Start the laboratory ↓</a></div></div></div></header>
+<div class="links"><a class="button" href="https://github.com/CotaExplore/pollyaxis/archive/ebd21230f47c090d84e02151e4b31678c89fa8ca.zip">Download source ZIP ↓</a><a href="https://github.com/CotaExplore/pollyaxis/tree/ebd21230f47c090d84e02151e4b31678c89fa8ca/">Browse this snapshot&nbsp;<span class="out" aria-hidden="true"></span></a><a href="#laboratory">Start the laboratory ↓</a></div></div></div></header>
 <main class="wrap story" id="main">
 <section id="version">
 <div><small>01 &nbsp; Source snapshot</small><h2>Check your copy</h2>
 <p>Extract the ZIP and open a terminal in the folder containing <code>cli.mjs</code>. You can run these commands without installing any npm packages.</p>
-<p><a href="https://github.com/CotaExplore/pollyaxis/commit/797c20445da5384bdb4dedc0031964300fae4a74">GitHub commit 797c20445da5&nbsp;<span class="out" aria-hidden="true"></span></a> · <a href="project.html#licence">Licence status</a></p></div>
+<p><a href="https://github.com/CotaExplore/pollyaxis/commit/ebd21230f47c090d84e02151e4b31678c89fa8ca">GitHub commit ebd21230f47c&nbsp;<span class="out" aria-hidden="true"></span></a> · <a href="project.html#licence">Licences</a></p></div>
 <div><pre><code>node cli.mjs --version
 node cli.mjs run examples/hello.plyx
 node tools/verify.mjs</code></pre>
@@ -26,7 +26,7 @@ node tools/verify.mjs</code></pre>
 <section id="laboratory">
 <div><small>02 &nbsp; Standalone laboratory</small><h2>Run a programme in your browser</h2>
 <p>The website shows recorded results. To analyse your own files, start the laboratory on your computer. It uses the engine in the download.</p>
-<a href="https://github.com/CotaExplore/pollyaxis/tree/797c20445da5384bdb4dedc0031964300fae4a74/laboratory">Inspect the laboratory files&nbsp;<span class="out" aria-hidden="true"></span></a></div>
+<a href="https://github.com/CotaExplore/pollyaxis/tree/ebd21230f47c090d84e02151e4b31678c89fa8ca/laboratory">Inspect the laboratory files&nbsp;<span class="out" aria-hidden="true"></span></a></div>
 <div><p>From the same folder, start the local service.</p>
 <pre><code>node laboratory/tools/serve-standalone.ts</code></pre>
 <p>Leave the terminal open. Once it shows <code>http://127.0.0.1:8765/</code>, open that address in your browser. If the service fails to start, check the version and whether another programme is using that port before continuing.</p>
@@ -55,19 +55,19 @@ node tools/verify.mjs</code></pre>
 </dl></div></section>
 <section id="book">
 <div><small>05 &nbsp; Handbook Draft 16</small><h2>Follow the book from source</h2>
-<p><a href="handbook.html#contents">Handbook contents</a> · <a href="reference/index.html">Language reference</a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/797c20445da5384bdb4dedc0031964300fae4a74/specification/technical-specification.md">Specification 0.32.4</a></p></div>
+<p><a href="handbook.html#contents">Handbook contents</a> · <a href="reference/index.html">Language reference</a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/ebd21230f47c090d84e02151e4b31678c89fa8ca/specification/technical-specification.md">Specification 0.32.4</a></p></div>
 <div><p>The book also describes a packaged edition and companion files. For the GitHub snapshot, open the <code>examples</code> directory. Use <code>node ../cli.mjs</code> where the book uses <code>pollyaxis</code>. Use <code>node query.mjs</code> in place of <code>sh query.sh</code> or <code>.\query.cmd</code>.</p>
 <pre><code>cd examples
 node ../cli.mjs run twice.plyx
 node query.mjs both-tests.json</code></pre>
 <p>Expect 42, then the two ordered pairs (2, 3) and (3, 2). Type <code>cd ..</code> to return to the top folder.</p>
-<p>For companion commands and results, use the <a href="https://github.com/CotaExplore/pollyaxis/blob/797c20445da5384bdb4dedc0031964300fae4a74/examples/README.md">example guide</a>, the <a href="https://github.com/CotaExplore/pollyaxis/blob/797c20445da5384bdb4dedc0031964300fae4a74/examples/scan-results.md">image results</a> and the <a href="https://github.com/CotaExplore/pollyaxis/tree/797c20445da5384bdb4dedc0031964300fae4a74/examples/collective">collective examples</a>. The public snapshot includes the specification as Markdown.</p></div></section>
+<p>For companion commands and results, use the <a href="https://github.com/CotaExplore/pollyaxis/blob/ebd21230f47c090d84e02151e4b31678c89fa8ca/examples/README.md">example guide</a>, the <a href="https://github.com/CotaExplore/pollyaxis/blob/ebd21230f47c090d84e02151e4b31678c89fa8ca/examples/scan-results.md">image results</a> and the <a href="https://github.com/CotaExplore/pollyaxis/tree/ebd21230f47c090d84e02151e4b31678c89fa8ca/examples/collective">collective examples</a>. The public snapshot includes the specification as Markdown.</p></div></section>
 <section id="versions">
 <div><small>06 &nbsp; Release status</small><h2>Returning to an earlier version</h2><p><a href="https://github.com/CotaExplore/pollyaxis/commits/main/">Source history&nbsp;<span class="out" aria-hidden="true"></span></a> · <a href="https://github.com/CotaExplore/pollyaxis/releases">GitHub releases&nbsp;<span class="out" aria-hidden="true"></span></a></p></div>
 <div><p>Keep the commit with your results. The download above fixes the language and laboratory to the same revision. The main branch can change. An older commit may lack files that later examples need.</p>
 <p>If the versions differ or the checks fail, keep your own files separate and extract a fresh copy of the linked snapshot. <a href="project.html#support">Report a repeatable problem</a> with the commit and version output. For a suspected security problem, <a href="project.html#security">request a private channel</a>.</p>
 <p>No published binary release or support period has been announced. A source archive in the project history carries no assurance of continuing support.</p></div></section>
 </main>
-<footer><div class="wrap"><strong>Pollyaxis · CotaExplore</strong><a href="reference/index.html#research">Research</a><a href="https://github.com/CotaExplore/pollyaxis/blob/797c20445da5384bdb4dedc0031964300fae4a74/specification/technical-specification.md">Specification</a><a href="project.html#licence">Licence and credits</a><a href="project.html#support">Support</a><a href="project.html#security">Security</a><a href="project.html#privacy">Privacy</a><a href="https://github.com/CotaExplore/pollyaxis_website">Website source&nbsp;<span class="out" aria-hidden="true"></span></a></div></footer>
+<footer><div class="wrap"><strong>Pollyaxis · CotaExplore</strong><a href="reference/index.html#research">Research</a><a href="https://github.com/CotaExplore/pollyaxis/blob/ebd21230f47c090d84e02151e4b31678c89fa8ca/specification/technical-specification.md">Specification</a><a href="project.html#licence">Licence and credits</a><a href="project.html#support">Support</a><a href="project.html#security">Security</a><a href="project.html#privacy">Privacy</a><a href="https://github.com/CotaExplore/pollyaxis_website">Website source&nbsp;<span class="out" aria-hidden="true"></span></a></div></footer>
 </body>
 </html>
