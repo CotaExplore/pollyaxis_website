@@ -1,0 +1,10 @@
+import Core
+import Text
+
+let left = oldRight
+let right = oldLeft
+
+let oldLeft = "A"
+let oldRight = "B"
+
+check if (Text::equal(left, right)) { false } else { true }
