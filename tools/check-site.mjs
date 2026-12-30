@@ -37,6 +37,11 @@ for (const [file, {html}] of pages) {
     const m = url.pathname.match(/^\/CotaExplore\/pollyaxis\/(blob|tree|commit)\/([^/]+)\/?(.*)$/)
     if (!m) continue
     const [, type, ref, path] = m
+    // The handbook supplement postdates the fixed source download.
+    if (ref === '6408f5ec24cf6e75a105c1231f76e11152e49ba5') {
+      assert(type === 'blob' && ['LICENSE.md', 'examples/README.md'].includes(path), href)
+      continue
+    }
     if (ref === 'main') assert(path === 'SECURITY.md', href)
     else assert.equal(ref, pin, href)
     if (type === 'commit') continue

@@ -2,6 +2,8 @@
 
 Open [the homepage](index.html) locally or serve the static files together. The site needs no build step, application backend, account or database. The home page displays recorded outcomes. To run the examples, use the matching [source and standalone laboratory](https://github.com/CotaExplore/pollyaxis/tree/ebd21230f47c090d84e02151e4b31678c89fa8ca).
 
+The [additional handbook examples](https://github.com/CotaExplore/pollyaxis/blob/6408f5ec24cf6e75a105c1231f76e11152e49ba5/examples/README.md) and [extended MIT-0 grant](https://github.com/CotaExplore/pollyaxis/blob/6408f5ec24cf6e75a105c1231f76e11152e49ba5/LICENSE.md) accompany the web edition. The Downloads page retains the original verified archive. Use the linked examples revision for the additional files.
+
 ## Guide to the pages
 
 - [Homepage and examples](index.html) · ticket assignments, declaration order, image reconstruction and observing plans.
