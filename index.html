@@ -11,11 +11,12 @@
 .hero,section{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:5%;padding:clamp(48px,6vw,92px) 0}.hero{background:radial-gradient(ellipse 35% 59% at 76% 50%,#002b45,transparent)}img{display:block;width:100%;height:auto}h1,h2{font:normal clamp(52px,6.1vw,92px)/1.02 Georgia,serif;margin:0 0 24px;letter-spacing:-.048em}h2{font-size:clamp(36px,4vw,56px);line-height:1.1}small{font:bold 13px/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#006464;display:block;margin-bottom:18px}header small{color:#67e0bd}.hero p{color:#d2e0ea;font-size:clamp(18px,1.5vw,21px);max-width:49ch}.links{margin-top:32px;font-weight:600;font-size:16px}.button{padding:14px 20px;border-radius:7px;color:#051728;background:#72e3c2}section+section{border-top:1px solid #cbd6d6}
 article{background:white;border:1px solid #d2dad9;padding:clamp(18px,3vw,36px);box-shadow:0 10px 36px #2635450a;border-radius:12px}button{font:inherit;cursor:pointer;color:#15384c;border:1px solid #96aab6;background:white;padding:10px 15px;border-radius:6px}button[aria-pressed=true]{background:#103551;color:white;border-color:#103551}.line{gap:8px;font-size:15px}dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}dl div{border:1px dashed #87a5b1;background:#f1f8fa;padding:14px;border-radius:6px}dd{margin:0;font:32px Georgia,serif}dt{font-size:14px;margin-bottom:6px}output{display:block;min-height:3.4em;font-weight:600;color:#006444}output.bad{color:#973716}article p{font-size:14px;margin:8px 0 0}pre{background:#0a2031;color:#eaf7ff;overflow:auto;padding:22px;font:15px/1.8 monospace;border-radius:9px}pre b{color:#76e4bf}pre i{color:#ffcc5a;font-style:normal}section>*{min-width:0}a:focus-visible,button:focus-visible{outline:3px solid #ea9211;outline-offset:5px}
 @media(max-width:760px){.hero,section{grid-template-columns:1fr;gap:28px}.hero{background:none}img{max-width:330px;margin:auto}nav,.links{gap:16px}nav .line{gap:14px}.hero{padding:36px 0}h1{font-size:clamp(42px,10vw,62px)}pre{font-size:13px;padding:14px}article button{padding:10px}.links{font-size:15px}}
+.images{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0}.grid{display:grid;grid-template-columns:repeat(2,42px);gap:2px}.grid span{text-align:center;line-height:42px;font-weight:bold;background:#ebf1f4}.grid .v1{background:#78dec6}.grid .v2{background:#164975;color:white}figure{margin:0}figcaption{font-size:14px;margin-top:5px}details{margin:20px 0}summary{cursor:pointer}#image{align-items:start}#image .line button{font-size:14px;padding:8px 10px}#image article a{overflow-wrap:anywhere}nav .line{gap:16px}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<nav aria-label="Main"><a class="brand" href="./index.html"><span class="mark"></span>Pollyaxis</a><div class="line"><a href="#exchange">Example</a><a href="#learn">First programme</a><a href="https://github.com/CotaExplore/pollyaxis">GitHub &#8599;&#xfe0e;</a></div></nav>
+<nav aria-label="Main"><a class="brand" href="./index.html"><span class="mark"></span>Pollyaxis</a><div class="line"><a href="#exchange">Example</a><a href="#learn">First programme</a><a href="#image">Image project</a><a href="https://github.com/CotaExplore/pollyaxis">GitHub &#8599;&#xfe0e;</a></div></nav>
 <div class="hero"><div><small>Open-source programming language</small>
 <h1>Nonlinear<br>programming<br>with Pollyaxis</h1>
 <p>Describe how the parts of your programme depend on one another. Pollyaxis follows those relationships to work out what can happen first and which changes must happen together.</p>
@@ -37,7 +38,7 @@ article{background:white;border:1px solid #d2dad9;padding:clamp(18px,3vw,36px);b
 </article></section>
 <section id="learn"><div><small>02 &nbsp; Your first programme</small><h2>Can the answer come first?</h2><p>Yes, on the page. To calculate the answer, the engine still needs the value of <code>seed</code>. The definition further down gives it 21, so doubling it gives 42.</p>
 <p>Save the code as <code>twice.plyx</code>. With Pollyaxis installed, run <code>pollyaxis run twice.plyx</code>. Move the seed above the answer and see whether the result changes.</p>
-<a href="https://github.com/CotaExplore/pollyaxis">Explore the language on GitHub &#8599;&#xfe0e;</a></div>
+<a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/twice.plyx">Open twice.plyx on GitHub &#8599;&#xfe0e;</a></div>
 <div><small>twice.plyx</small>
 <pre tabindex="0"><code><b>import</b> Core
 <b>import</b> Integer
@@ -50,7 +51,32 @@ article{background:white;border:1px solid #d2dad9;padding:clamp(18px,3vw,36px);b
 
 <b>fn</b> result() -> Core::Integer = answer
 <b>entry</b> result</code></pre></div></section>
-</main>
+<section id="image"><div><small>03 &nbsp; From the Pollyaxis handbook</small>
+<h2>Which image made these readings?</h2>
+<p>In the first programme you knew the starting number and wanted the answer. Now imagine you have the answer and want to know what could have produced it.</p>
+<p>A detector has four cells arranged in a square. Each records 0, 1 or 2 units of light. Every row and every column adds up to 2. How many different images fit?</p>
+<p>Try adding a measurement from the top left to the bottom right. Can a diagonal total of 3 work?</p>
+<details><summary>Read the Pollyaxis relation</summary><pre tabindex="0"><code>module Image {
+  import Core
+  import Integer
+  import Relations
+  relation Scan(a: Core::Integer, b: Core::Integer,
+                c: Core::Integer, d: Core::Integer)
+      semantics Relations::Classical {
+    term top: Core::Integer = Integer::add(a, b);
+    term bottom: Core::Integer = Integer::add(c, d);
+    term left: Core::Integer = Integer::add(a, c);
+    term right: Core::Integer = Integer::add(b, d);
+    term diagonal: Core::Integer = Integer::add(a, d);
+  }
+}
+</code></pre></details>
+<a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/scan.plyx">Open scan.plyx on GitHub ↗</a></div>
+<article aria-label="Detector readings"><small>Extra measurement</small>
+<div class="line"><button data-case="0" aria-pressed="true">None</button><button data-case="1" aria-pressed="false">Diagonal 4</button><button data-case="2" aria-pressed="false">Diagonal 3</button></div>
+<div aria-live="polite"><div class="images"></div><strong id="finding"></strong></div>
+<p>Recorded results from the handbook’s image reconstruction project, pages 220–222.</p><p><a id="request"></a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/main/examples/scan-results.md">All results</a></p>
+</article></section></main>
 <footer><div class="wrap"><strong>Pollyaxis</strong><a href="https://github.com/CotaExplore/pollyaxis_website">Website source &#8599;&#xfe0e;</a></div></footer>
 <script>
 const buttons = document.querySelectorAll('button[data-mode]');
@@ -62,5 +88,39 @@ for (const button of buttons) button.addEventListener('click', () => {
   result.classList.toggle('bad',!both);
   result.textContent = both ? 'The tickets now say B and A. Each person has a different seat, so the exchange passes.' : 'Both tickets now say B. The proposed change fails the check.';
 });
+
+const scans = [["scan-rows.json", [[0, 2, 2, 0, 0], [1, 1, 1, 1, 2], [2, 0, 0, 2, 4]]], ["scan-four.json", [[2, 0, 0, 2, 4]]], ["scan-odd.json", []]];
+const findings = [
+ 'Three images fit. The row and column totals leave the top left cell free to be 0, 1 or 2.',
+ 'One image fits. Both cells on the diagonal must be 2 to give a total of 4.',
+ 'No image fits. The original readings force the two diagonal cells to be equal. Two equal whole numbers cannot add up to 3.'
+];
+function showScan(i) {
+ const [file,rows]=scans[i];
+ const images=document.querySelector('.images');
+ images.replaceChildren();
+ for(const row of rows){
+  const figure=document.createElement('figure');
+  const grid=document.createElement('div');
+  grid.className='grid';
+  for(const value of row.slice(0,4)){
+   const cell=document.createElement('span');
+   cell.textContent=value;
+   cell.className='v'+value;
+   grid.append(cell);
+  }
+  const label=document.createElement('figcaption');
+  label.textContent='Diagonal '+row[4];
+  figure.append(grid,label);
+  images.append(figure);
+ }
+ const request=document.getElementById('request');
+ request.href='https://github.com/CotaExplore/pollyaxis/blob/main/examples/'+file;
+ request.textContent=file;
+ document.getElementById('finding').textContent=findings[i];
+ for(const b of document.querySelectorAll('[data-case]')) b.setAttribute('aria-pressed',String(Number(b.dataset.case)===i));
+}
+for(const b of document.querySelectorAll('[data-case]')) b.onclick=()=>showScan(Number(b.dataset.case));
+showScan(0);
 </script>
 </body></html>
