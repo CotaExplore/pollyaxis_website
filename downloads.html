@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads · Pollyaxis</title>
+<meta name="description" content="One source download gives you the command line, the standalone laboratory and the examples for Handbook Draft 16. You’ll need Node.js 24.24.0 to follow the tested setup.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body><a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap"><nav aria-label="Main"><a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Pollyaxis</a><div class="line"><a href="index.html#exchange">Examples</a><a href="handbook.html#contents">Handbook</a><a href="reference/index.html">Reference</a><a href="downloads.html#laboratory">Laboratory</a><a href="downloads.html" aria-current="page">Downloads</a><a href="project.html">Help</a><a href="https://github.com/CotaExplore/pollyaxis">GitHub&nbsp;<span class="out" aria-hidden="true"></span></a></div></nav>
+<div class="mast"><small>Pollyaxis 0.32.4 · Engine build 42</small><h1>Downloads</h1>
+<p>One source download gives you the command line, the standalone laboratory and the examples for Handbook Draft 16. You’ll need Node.js 24.24.0 to follow the tested setup.</p>
+<div class="links"><a class="button" href="https://github.com/CotaExplore/pollyaxis/archive/fd725de5593741aeec9ac6c255aa3bca81775f35.zip">Download source ZIP ↓</a><a href="https://github.com/CotaExplore/pollyaxis/tree/fd725de5593741aeec9ac6c255aa3bca81775f35/">Browse this snapshot&nbsp;<span class="out" aria-hidden="true"></span></a><a href="#laboratory">Start the laboratory ↓</a></div></div></div></header>
+<main class="wrap story" id="main">
+<section id="version">
+<div><small>01 &nbsp; Source snapshot</small><h2>Check your copy</h2>
+<p>Extract the ZIP and open a terminal in the folder containing <code>cli.mjs</code>. You can run these commands without installing any npm packages.</p>
+<p><a href="https://github.com/CotaExplore/pollyaxis/commit/fd725de5593741aeec9ac6c255aa3bca81775f35">GitHub commit fd725de55937&nbsp;<span class="out" aria-hidden="true"></span></a> · <a href="project.html#licence">Licence status</a></p></div>
+<div><pre><code>node cli.mjs --version
+node cli.mjs run examples/hello.plyx
+node tools/verify.mjs</code></pre>
+<p>Look for language <strong>0.32.4</strong>, engine build <strong>42</strong> and source profile <strong>0.32.1</strong>. The second command prints <strong>Hello, Pollyaxis!</strong> The checks include a double booking that should fail.</p>
+<p class="note">This is a development snapshot. These checks reproduce examples. They cannot authenticate a publisher. No Windows, macOS or Linux installer is available here.</p>
+<p><a href="#versions">Check versions and release status</a></p></div></section>
+<section id="laboratory">
+<div><small>02 &nbsp; Standalone laboratory</small><h2>Run a programme in your browser</h2>
+<p>The website shows recorded results. To analyse your own files, start the laboratory on your computer. It uses the engine in the download.</p>
+<a href="https://github.com/CotaExplore/pollyaxis/tree/fd725de5593741aeec9ac6c255aa3bca81775f35/laboratory">Inspect the laboratory files&nbsp;<span class="out" aria-hidden="true"></span></a></div>
+<div><p>From the same folder, start the local service.</p>
+<pre><code>node laboratory/tools/serve-standalone.ts</code></pre>
+<p>Leave the terminal open. Once it shows <code>http://127.0.0.1:8765/</code>, open that address in your browser. If the service fails to start, check the version and whether another programme is using that port before continuing.</p>
+<p>In <strong>Order</strong>, choose <strong>Open file</strong>, select <code>examples/twice.plyx</code> and choose <strong>Analyse input</strong>. The result is 42. Change 21 to 22 and analyse again to get 44.</p>
+<p>Choose <strong>Save file</strong> to keep your input and <strong>Save result</strong> to download the report. Reports can include source. Check them before sharing.</p>
+<p class="note">Switching stations keeps your edits in memory. Reloading or closing the page discards unsaved work. Save first, then press <strong>Ctrl+C</strong> in the terminal to stop the service.</p></div></section>
+<section id="tickets">
+<div><small>03 &nbsp; Worked example</small><h2>Try the seat exchange</h2>
+<p>Start the <a href="#laboratory">local laboratory</a> and select <strong>Order</strong>. Open each of these files in turn and select <strong>Analyse input</strong>.</p><a href="index.html#exchange">Return to the illustrated example →</a></div>
+<div><h3><a download href="partial.plyx">One ticket · partial.plyx ↓</a></h3><p>Both tickets claim seat B. The result is <strong>refuted</strong>. Look for <code>E_MATH_REFUTED</code> in the diagnostic.</p>
+<h3><a download href="exchange.plyx">Both tickets · exchange.plyx ↓</a></h3>
+<p>The seats are now B and A. The check is <strong>established</strong>. Neither example issues tickets. To inspect how a whole change takes effect, try the Collective station.</p></div></section>
+<section id="stations">
+<div><small>04 &nbsp; Nine stations</small><h2>What can I inspect?</h2><p>Eight stations accept input. Start with the supplied examples to see which file format each station expects. Use the Reference Atlas to look up the rules.</p>
+<a href="handbook.html#labguide">Read the laboratory guide →</a></div>
+<div><dl>
+<div><dt>Order</dt><dd>Trace the dependencies between declarations and run an entry point.</dd></div>
+<div><dt>Axes</dt><dd>Compare the identities of axes with the same coordinates.</dd></div>
+<div><dt>Collective</dt><dd>Compare a complete proposal with changes to one part at a time.</dd></div>
+<div><dt>Joint</dt><dd>See what is lost when you reconstruct a relation from its pairwise projections.</dd></div>
+<div><dt>Evidence</dt><dd>Distinguish a refuted claim from one that remains unresolved.</dd></div>
+<div><dt>Logic</dt><dd>Inspect the scope of quantifiers and the grouping of expressions.</dd></div>
+<div><dt>Align</dt><dd>Check whether there is a unique correspondence between positions.</dd></div>
+<div><dt>Calls</dt><dd>Inspect which function a call selects and how its types are inferred.</dd></div>
+<div><dt>Atlas</dt><dd>Look up clauses, definitions, interfaces and diagnostics.</dd></div>
+</dl></div></section>
+<section id="book">
+<div><small>05 &nbsp; Handbook Draft 16</small><h2>Follow the book from source</h2>
+<p><a href="handbook.html#contents">Handbook contents</a> · <a href="reference/index.html">Language reference</a> · <a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/specification/technical-specification.md">Specification 0.32.4</a></p></div>
+<div><p>The book also describes a packaged edition and companion files. For the GitHub snapshot, open the <code>examples</code> directory. Use <code>node ../cli.mjs</code> where the book uses <code>pollyaxis</code>. Use <code>node query.mjs</code> in place of <code>sh query.sh</code> or <code>.\query.cmd</code>.</p>
+<pre><code>cd examples
+node ../cli.mjs run twice.plyx
+node query.mjs both-tests.json</code></pre>
+<p>Expect 42, then the two ordered pairs (2, 3) and (3, 2). Type <code>cd ..</code> to return to the top folder.</p>
+<p>For companion commands and results, use the <a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/README.md">example guide</a>, the <a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/scan-results.md">image results</a> and the <a href="https://github.com/CotaExplore/pollyaxis/tree/fd725de5593741aeec9ac6c255aa3bca81775f35/examples/collective">collective examples</a>. The public snapshot includes the specification as Markdown.</p></div></section>
+<section id="versions">
+<div><small>06 &nbsp; Release status</small><h2>Returning to an earlier version</h2><p><a href="https://github.com/CotaExplore/pollyaxis/commits/main/">Source history&nbsp;<span class="out" aria-hidden="true"></span></a> · <a href="https://github.com/CotaExplore/pollyaxis/releases">GitHub releases&nbsp;<span class="out" aria-hidden="true"></span></a></p></div>
+<div><p>Keep the commit with your results. The download above fixes the language and laboratory to the same revision. The main branch can change. An older commit may lack files that later examples need.</p>
+<p>If the versions differ or the checks fail, keep your own files separate and extract a fresh copy of the linked snapshot. <a href="project.html#support">Report a repeatable problem</a> with the commit and version output. For a suspected security problem, <a href="project.html#security">request a private channel</a>.</p>
+<p>No published binary release or support period has been announced. A source archive in the project history carries no assurance of continuing support.</p></div></section>
+</main>
+<footer><div class="wrap"><strong>Pollyaxis · CotaExplore</strong><a href="reference/index.html#research">Research</a><a href="https://github.com/CotaExplore/pollyaxis/blob/fd725de5593741aeec9ac6c255aa3bca81775f35/specification/technical-specification.md">Specification</a><a href="project.html#licence">Licence and credits</a><a href="project.html#support">Support</a><a href="project.html#security">Security</a><a href="project.html#privacy">Privacy</a><a href="https://github.com/CotaExplore/pollyaxis_website">Website source&nbsp;<span class="out" aria-hidden="true"></span></a></div></footer>
+</body>
+</html>
